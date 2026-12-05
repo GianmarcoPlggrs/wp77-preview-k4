@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="it" data-tod="golden">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Wajer 77 · Charter a Porto Cervo — sito dimostrativo</title>
+<meta name="description" content="Sito dimostrativo non ufficiale: charter di un motoryacht Wajer 77 da Porto Cervo, Costa Smeralda.">
+<meta name="theme-color" content="#0b1a2a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2715%27 fill=%27%230b1a2a%27/%3E%3Cpath d=%27M16 5l3 11-3 11-3-11z%27 fill=%27%23e2bd78%27/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }</script>
+<script defer src="data/map-data.js"></script>
+<script defer src="data/crediti.js"></script>
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#barca"><span lang="it">Salta al contenuto</span><span lang="en">Skip to content</span></a>
+<div class="compass" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22"/><path class="needle" d="M24 6 L28 24 L24 42 L20 24 Z"/><text x="24" y="5.5">N</text></svg></div>
+
+<header class="bar" id="top">
+  <a class="brand" href="#top" aria-label="Wajer 77 Porto Cervo">
+    <span class="brand__mark">W77</span><span class="brand__name">Porto Cervo <em>charter</em></span>
+  </a>
+  <nav class="nav" aria-label="Sezioni">
+    <a href="#barca"><span lang="it">La barca</span><span lang="en">The yacht</span></a>
+    <a href="#itinerari"><span lang="it">Itinerari</span><span lang="en">Itineraries</span></a>
+    <a href="#esperienza"><span lang="it">Esperienza</span><span lang="en">Experience</span></a>
+    <a href="#galleria"><span lang="it">Galleria</span><span lang="en">Gallery</span></a>
+    <a href="#preventivo" class="nav__cta"><span lang="it">Preventivo</span><span lang="en">Enquire</span></a>
+  </nav>
+  <div class="bar__tools">
+    <button class="lang" type="button" aria-label="Lingua / Language"><span class="lang__it">IT</span><span class="lang__sep">/</span><span class="lang__en">EN</span></button>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="mnav"><span lang="it">Menu</span><span lang="en">Menu</span></button>
+  </div>
+</header>
+<nav class="mnav" id="mnav" aria-label="Menu" hidden>
+  <a href="#barca"><span lang="it">La barca</span><span lang="en">The yacht</span></a>
+  <a href="#itinerari"><span lang="it">Itinerari</span><span lang="en">Itineraries</span></a>
+  <a href="#esperienza"><span lang="it">Esperienza</span><span lang="en">Experience</span></a>
+  <a href="#galleria"><span lang="it">Galleria</span><span lang="en">Gallery</span></a>
+  <a href="#stagioni"><span lang="it">Stagione e regole</span><span lang="en">Season &amp; rules</span></a>
+  <a href="#faq">FAQ</a>
+  <a href="#preventivo"><span lang="it">Preventivo</span><span lang="en">Enquire</span></a>
+</nav>
+
+<div class="stage" aria-hidden="true">
+  <canvas id="scene"></canvas>
+  <picture class="stage__poster">
+    <source media="(max-aspect-ratio: 1/1)" srcset="img/3d/poster-hero-m-780.webp">
+    <img src="img/3d/poster-hero-1920.webp" srcset="img/3d/poster-hero-1280.webp 1280w, img/3d/poster-hero-1920.webp 1920w" sizes="100vw" alt="" fetchpriority="high">
+  </picture>
+  <div class="stage__veil"></div>
+  <div class="hotspots" id="hotspots"></div>
+</div>
+
+<main>
+<section class="hero" id="hero" data-sezione="hero">
+  <p class="hero__coord"><span>41°08′N</span><span>9°32′E</span><span class="hero__place">Porto Cervo · Costa Smeralda</span></p>
+  <h1 class="hero__title">
+    <span class="line" lang="it"><span>La Gallura</span></span><span class="line" lang="it"><span><em>dal mare,</em></span></span><span class="line" lang="it"><span>a modo tuo.</span></span>
+    <span class="line" lang="en"><span>Gallura,</span></span><span class="line" lang="en"><span><em>from the sea,</em></span></span><span class="line" lang="en"><span>your way.</span></span>
+  </h1>
+  <p class="hero__lead">
+    <span lang="it">Charter privato a bordo di un Wajer 77 da Porto Cervo: calette di granito, l’Arcipelago di La Maddalena, Tavolara all’orizzonte.</span>
+    <span lang="en">A private charter aboard a Wajer 77 from Porto Cervo: granite coves, the La Maddalena Archipelago, Tavolara on the horizon.</span>
+  </p>
+  <div class="hero__actions">
+    <a class="btn btn--brass" href="#preventivo"><span lang="it">Richiedi un preventivo</span><span lang="en">Request a quote</span></a>
+    <a class="btn btn--ghost" href="#itinerari"><span lang="it">Le rotte</span><span lang="en">The routes</span></a>
+  </div>
+  <div class="tod" role="group" aria-label="Ora del giorno / Time of day">
+    <span class="tod__label"><span lang="it">Luce</span><span lang="en">Light</span></span>
+    <button type="button" data-t="0.215" aria-pressed="false"><span lang="it">Alba</span><span lang="en">Dawn</span></button>
+    <button type="button" data-t="0.5" aria-pressed="false"><span lang="it">Mezzodì</span><span lang="en">Noon</span></button>
+    <button type="button" data-t="0.765" aria-pressed="true"><span lang="it">Ora d’oro</span><span lang="en">Golden</span></button>
+    <button type="button" data-t="0.93" aria-pressed="false"><span lang="it">Notte</span><span lang="en">Night</span></button>
+  </div>
+  <button class="gyro" type="button" hidden><span lang="it">Muovi la scena col telefono</span><span lang="en">Tilt to move the scene</span></button>
+  <p class="hero__note"><span lang="it">Illustrazione 3D procedurale, non un modello ufficiale.</span><span lang="en">Procedural 3D illustration, not an official model.</span></p>
+  <a class="hero__scroll" href="#barca" aria-label="Scorri"><span></span></a>
+</section>
+
+<section class="boat" id="barca" data-sezione="barca">
+  <div class="boat__intro reveal">
+    <p class="eyebrow">01 — <span lang="it">La barca</span><span lang="en">The yacht</span></p>
+    <h2><span lang="it">Ventitré metri di <em>calma veloce</em>.</span><span lang="en">Twenty-three metres of <em>fast calm</em>.</span></h2>
+    <p><span lang="it">Il Wajer 77 è un motoryacht olandese pensato per la navigazione di giornata e per notti a bordo in sei. Scorri: la camera gira intorno alla barca. Tocca i punti per i dettagli.</span><span lang="en">The Wajer 77 is a Dutch motor yacht designed for day cruising and overnight comfort for six. Scroll and the camera circles the yacht. Tap the points for details.</span></p>
+    <div class="views" role="group" aria-label="Viste">
+      <button type="button" data-view="hero"><span lang="it">Prua</span><span lang="en">Bow</span></button>
+      <button type="button" data-view="profile"><span lang="it">Profilo</span><span lang="en">Profile</span></button>
+      <button type="button" data-view="stern"><span lang="it">Poppa</span><span lang="en">Stern</span></button>
+      <button type="button" data-view="deck"><span lang="it">Dall’alto</span><span lang="en">Top</span></button>
+      <button type="button" data-view="scroll" aria-pressed="true"><span lang="it">Segui lo scroll</span><span lang="en">Follow scroll</span></button>
+    </div>
+  </div>
+  <div class="boat__spacer" aria-hidden="true"></div>
+  <div class="specs reveal">
+    <p class="eyebrow"><span lang="it">Dati del costruttore</span><span lang="en">Builder’s data</span></p>
+    <dl class="specs__grid">
+      <div><dt><span lang="it">Lunghezza f.t.</span><span lang="en">Length overall</span></dt><dd><b data-count="23.45">23,45</b> m</dd></div>
+      <div><dt><span lang="it">Baglio</span><span lang="en">Beam</span></dt><dd><b data-count="5.80">5,80</b> m</dd></div>
+      <div><dt><span lang="it">Pescaggio</span><span lang="en">Draft</span></dt><dd><b data-count="1.80">1,80</b> m</dd></div>
+      <div><dt><span lang="it">Dislocamento</span><span lang="en">Displacement</span></dt><dd><b data-count="51">51</b> t <small><span lang="it">mezzo carico</span><span lang="en">half load</span></small></dd></div>
+      <div><dt><span lang="it">Motori</span><span lang="en">Engines</span></dt><dd><b>3 ×</b> Volvo Penta IPS 1200 <small>D13 · 900 hp</small></dd></div>
+      <div><dt><span lang="it">Velocità</span><span lang="en">Speed</span></dt><dd><span lang="it">fino a</span><span lang="en">up to</span> <b data-count="37">37</b> kn <small><span lang="it">crociera 25 kn · dati per IPS 1350</span><span lang="en">cruise 25 kn · figures for IPS 1350</span></small></dd></div>
+      <div><dt><span lang="it">Autonomia</span><span lang="en">Range</span></dt><dd><b data-count="350">350</b> nm</dd></div>
+      <div><dt><span lang="it">Sottocoperta</span><span lang="en">Below deck</span></dt><dd><b>3</b> suite <small><span lang="it">comfort notturno per 6 ospiti · cabina equipaggio</span><span lang="en">overnight comfort for 6 guests · crew cabin</span></small></dd></div>
+    </dl>
+    <p class="fine"><span lang="it">Fonte: scheda del modello su wajer.com, letta il 05/12/2026. Motorizzazione, anno, ospiti ammessi e dotazioni della barca in charter</span><span lang="en">Source: model page on wajer.com, read 05/12/2026. Engines, year, guest capacity and equipment of the charter yacht</span> <mark class="ph"><span lang="it">da confermare</span><span lang="en">to be confirmed</span></mark>.</p>
+    <ul class="kit">
+      <li><span lang="it">Tender Williams 325 Jet</span><span lang="en">Williams 325 Jet tender</span></li>
+      <li><span lang="it">Joystick e Dynamic Positioning</span><span lang="en">Joystick and Dynamic Positioning</span></li>
+      <li><span lang="it">Wet bar con grill e fabbricatore di ghiaccio</span><span lang="en">Wet bar with grill and ice maker</span></li>
+      <li><span lang="it">Parabordi gonfiabili automatici</span><span lang="en">Automatic inflatable fenders</span></li>
+      <li><span lang="it">Camera 360° e vetri privacy</span><span lang="en">360° camera and privacy glass</span></li>
+    </ul>
+    <p class="fine"><span lang="it">Dotazioni del modello indicate dal costruttore; quelle a bordo</span><span lang="en">Model equipment listed by the builder; actual equipment on board</span> <mark class="ph"><span lang="it">da confermare</span><span lang="en">to be confirmed</span></mark>.</p>
+  </div>
+</section>
+
+<section class="routes" id="itinerari" data-sezione="itinerari">
+  <div class="wrap">
+    <div class="routes__head reveal">
+      <p class="eyebrow">02 — <span lang="it">Itinerari</span><span lang="en">Itineraries</span></p>
+      <h2><span lang="it">Tre giornate, <em>tre mari</em>.</span><span lang="en">Three days, <em>three seas</em>.</span></h2>
+      <p><span lang="it">Rotte indicative disegnate sulla costa reale (OpenStreetMap). Meteo, regole del Parco e preferenze decidono la rotta del giorno.</span><span lang="en">Indicative routes drawn on the real coastline (OpenStreetMap). Weather, park rules and your wishes set each day’s course.</span></p>
+    </div>
+    <div class="routes__ui">
+      <div class="tabs" role="tablist" aria-label="Giornate">
+        <button role="tab" type="button" data-route="smeralda" aria-selected="true"><span class="tabs__n">I</span><span lang="it">Costa Smeralda</span><span lang="en">Costa Smeralda</span></button>
+        <button role="tab" type="button" data-route="arcipelago" aria-selected="false"><span class="tabs__n">II</span><span lang="it">Arcipelago</span><span lang="en">Archipelago</span></button>
+        <button role="tab" type="button" data-route="tavolara" aria-selected="false"><span class="tabs__n">III</span>Tavolara</button>
+      </div>
+      <div class="map" id="map"><svg id="mapsvg" role="img" aria-label="Mappa della Gallura nord-orientale"></svg><p class="map__osm">© OpenStreetMap contributors · ODbL</p></div>
+      <div class="route-card" id="routecard" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="exp" id="esperienza" data-sezione="esperienza">
+  <div class="wrap exp__grid">
+    <div class="exp__text reveal">
+      <p class="eyebrow">03 — <span lang="it">Esperienza</span><span lang="en">Experience</span></p>
+      <h2><span lang="it">Il tempo, <em>servito freddo</em>.</span><span lang="en">Time, <em>served chilled</em>.</span></h2>
+      <p><span lang="it">Una giornata che si costruisce attorno a voi: un bagno in una cala di granito, un crudo di pesce all’ombra dell’hardtop, bollicine al tramonto mentre la costa diventa rosa.</span><span lang="en">A day built around you: a swim in a granite cove, raw fish under the hardtop’s shade, sparkling wine at sunset as the coast turns pink.</span></p>
+      <ul class="exp__list">
+        <li><b><span lang="it">Cantina</span><span lang="en">Cellar</span></b><span lang="it">Vini fermi pregiati e bollicine di alta qualità; carta</span><span lang="en">Fine still wines and premium sparkling wines; list</span> <mark class="ph"><span lang="it">da definire</span><span lang="en">to be defined</span></mark></li>
+        <li><b><span lang="it">Cucina</span><span lang="en">Kitchen</span></b><span lang="it">Crudi di pesce e piatti di mare; menù</span><span lang="en">Raw fish and seafood dishes; menu</span> <mark class="ph"><span lang="it">da definire</span><span lang="en">to be defined</span></mark></li>
+        <li><b><span lang="it">A terra</span><span lang="en">Ashore</span></b><span lang="it">Soste nei ristoranti della costa su prenotazione, da concordare. Il Nikki Beach Costa Smeralda, a Cala Petra Ruja, si raggiunge anche in yacht privato.</span><span lang="en">Stops at coastal restaurants on reservation, to be arranged. Nikki Beach Costa Smeralda, at Cala Petra Ruja, can be reached by private yacht.</span></li>
+        <li><b><span lang="it">Equipaggio</span><span lang="en">Crew</span></b><mark class="ph"><span lang="it">composizione da confermare</span><span lang="en">to be confirmed</span></mark></li>
+      </ul>
+    </div>
+    <figure class="exp__fig exp__fig--a reveal"><img loading="lazy" src="img/bollicine-versate-vista-mare-1280.webp" srcset="img/bollicine-versate-vista-mare-640.webp 640w, img/bollicine-versate-vista-mare-1280.webp 1280w" sizes="(max-width: 760px) 90vw, 40vw" alt="Bollicine versate in un calice con vista mare" width="1280" height="853"></figure>
+    <figure class="exp__fig exp__fig--b reveal"><img loading="lazy" src="img/crudo-di-pesce-sul-mare-1280.webp" srcset="img/crudo-di-pesce-sul-mare-640.webp 640w, img/crudo-di-pesce-sul-mare-1280.webp 1280w" sizes="(max-width: 760px) 70vw, 28vw" alt="Crudo di pesce servito davanti al mare" width="1280" height="853"></figure>
+  </div>
+  <p class="wrap fine"><span lang="it">Immagini d’atmosfera, non scattate a bordo della barca in charter.</span><span lang="en">Mood images, not taken aboard the charter yacht.</span></p>
+</section>
+
+<section class="gallery" id="galleria" data-sezione="galleria">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">04 — <span lang="it">Galleria</span><span lang="en">Gallery</span></p>
+      <h2><span lang="it">Luoghi che <em>restano addosso</em>.</span><span lang="en">Places that <em>stay with you</em>.</span></h2>
+    </div>
+    <div class="gal" id="gal"></div>
+  </div>
+</section>
+
+<section class="season" id="stagioni" data-sezione="stagioni">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">05 — <span lang="it">Stagione e regole del mare</span><span lang="en">Season &amp; rules of the sea</span></p>
+      <h2><span lang="it">Il mare ha <em>i suoi tempi</em>.</span><span lang="en">The sea keeps <em>its own time</em>.</span></h2>
+    </div>
+    <div class="season__grid">
+      <article class="reveal"><h3><span lang="it">Stagione</span><span lang="en">Season</span></h3><p><span lang="it">Il Nikki Beach Costa Smeralda indica la riapertura a fine maggio 2027, fino a metà settembre 2027. Periodo di charter e disponibilità</span><span lang="en">Nikki Beach Costa Smeralda states it reopens at the end of May 2027, until mid-September 2027. Charter season and availability</span> <mark class="ph"><span lang="it">da confermare</span><span lang="en">to be confirmed</span></mark>.</p><p class="fine">nikkibeach.com/costa-smeralda</p></article>
+      <article class="reveal"><h3><span lang="it">Parco di La Maddalena</span><span lang="en">La Maddalena Park</span></h3><p><span lang="it">Navigazione, sosta e ancoraggio nell’Arcipelago sono soggetti alle regole e alle autorizzazioni del Parco Nazionale in vigore al momento dell’uscita.</span><span lang="en">Navigation, stopping and anchoring in the Archipelago are subject to the National Park’s rules and permits in force on the day.</span></p><p class="fine">lamaddalenapark.it</p></article>
+      <article class="reveal"><h3><span lang="it">Spiaggia Rosa</span><span lang="en">Pink Beach</span></h3><p><span lang="it">La Spiaggia Rosa di Budelli è zona di tutela integrale: niente sbarco né sosta davanti alla spiaggia. Si ammira da lontano.</span><span lang="en">Budelli’s Pink Beach is a fully protected zone: no landing or stopping off the beach. It is admired from a distance.</span></p></article>
+      <article class="reveal"><h3><span lang="it">Clima</span><span lang="en">Climate</span></h3><p><mark class="ph"><span lang="it">Dati climatici mensili da inserire con fonte ufficiale</span><span lang="en">Monthly climate data to be added with an official source</span></mark></p></article>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq" data-sezione="faq">
+  <div class="wrap faq__grid">
+    <div class="reveal"><p class="eyebrow">06 — FAQ</p><h2><span lang="it">Domande <em>frequenti</em>.</span><span lang="en">Frequently <em>asked</em>.</span></h2></div>
+    <div class="faq__list">
+      <details><summary><span lang="it">Quante persone possono salire a bordo?</span><span lang="en">How many guests can come aboard?</span></summary><p><span lang="it">Il costruttore indica comfort notturno per sei ospiti in tre suite. Il numero di ospiti ammessi in giornata dipende dalla licenza di noleggio:</span><span lang="en">The builder states overnight comfort for six guests in three suites. Day guest capacity depends on the charter licence:</span> <mark class="ph"><span lang="it">da confermare</span><span lang="en">to be confirmed</span></mark>.</p></details>
+      <details><summary><span lang="it">Da dove si parte?</span><span lang="en">Where do we depart from?</span></summary><p><span lang="it">Gli itinerari sono pensati con partenza da Porto Cervo. Punto d’imbarco esatto</span><span lang="en">Itineraries are planned from Porto Cervo. Exact boarding point</span> <mark class="ph"><span lang="it">da confermare</span><span lang="en">to be confirmed</span></mark>.</p></details>
+      <details><summary><span lang="it">Si può andare all’Arcipelago di La Maddalena?</span><span lang="en">Can we visit the La Maddalena Archipelago?</span></summary><p><span lang="it">Sì, nel rispetto delle regole e delle autorizzazioni del Parco Nazionale. Alcune zone sono a tutela integrale e si guardano solo da lontano.</span><span lang="en">Yes, following the National Park’s rules and permits. Some areas are fully protected and can only be seen from a distance.</span></p></details>
+      <details><summary><span lang="it">Possiamo fermarci a pranzo in un ristorante?</span><span lang="en">Can we stop for lunch at a restaurant?</span></summary><p><span lang="it">Sì, su prenotazione e secondo disponibilità del locale. Nessun accordo con i locali citati è dichiarato in questo sito.</span><span lang="en">Yes, on reservation and subject to the venue’s availability. No partnership with the venues mentioned is claimed on this site.</span></p></details>
+      <details><summary><span lang="it">Cosa è incluso nel prezzo?</span><span lang="en">What is included in the price?</span></summary><p><mark class="ph"><span lang="it">Tariffe e inclusioni (carburante, cambusa, IVA) da confermare</span><span lang="en">Rates and inclusions (fuel, provisions, VAT) to be confirmed</span></mark>.</p></details>
+      <details><summary><span lang="it">E se il meteo cambia?</span><span lang="en">What if the weather changes?</span></summary><p><span lang="it">La rotta si adatta al vento e al mare del giorno: la Gallura offre ridossi su più lati. Condizioni di rinvio</span><span lang="en">The route adapts to the day’s wind and sea: Gallura offers shelter on several sides. Postponement terms</span> <mark class="ph"><span lang="it">da confermare</span><span lang="en">to be confirmed</span></mark>.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="quote" id="preventivo" data-sezione="preventivo">
+  <div class="wrap quote__grid">
+    <div class="reveal">
+      <p class="eyebrow">07 — <span lang="it">Preventivo</span><span lang="en">Enquiry</span></p>
+      <h2><span lang="it">Disegniamo <em>la vostra giornata</em>.</span><span lang="en">Let’s design <em>your day</em>.</span></h2>
+      <p><span lang="it">Raccontateci date, ospiti e desideri. Questo modulo è dimostrativo: non invia nulla.</span><span lang="en">Tell us dates, guests and wishes. This form is a demo: nothing is sent.</span></p>
+      <p class="contact"><span lang="it">Contatti</span><span lang="en">Contacts</span>: <mark class="ph"><span lang="it">telefono, e-mail e nome del servizio da confermare</span><span lang="en">phone, e-mail and service name to be confirmed</span></mark></p>
+    </div>
+    <form class="form reveal" id="form" novalidate>
+      <div class="field"><label for="f-name"><span lang="it">Nome</span><span lang="en">Name</span></label><input id="f-name" name="name" autocomplete="name" required minlength="2"><p class="err" data-for="f-name"></p></div>
+      <div class="field"><label for="f-mail">E-mail</label><input id="f-mail" name="email" type="email" autocomplete="email" required><p class="err" data-for="f-mail"></p></div>
+      <div class="field field--half"><label for="f-date"><span lang="it">Data desiderata</span><span lang="en">Preferred date</span></label><input id="f-date" name="date" type="date" required><p class="err" data-for="f-date"></p></div>
+      <div class="field field--half"><label for="f-guests"><span lang="it">Ospiti</span><span lang="en">Guests</span></label><input id="f-guests" name="guests" type="number" inputmode="numeric" min="1" max="12" required><p class="err" data-for="f-guests"></p></div>
+      <div class="field"><label for="f-route"><span lang="it">Itinerario</span><span lang="en">Itinerary</span></label>
+        <select id="f-route" name="route"><option value="smeralda">I · Costa Smeralda</option><option value="arcipelago">II · Arcipelago / Archipelago</option><option value="tavolara">III · Tavolara</option><option value="libero">— su misura / bespoke</option></select></div>
+      <div class="field"><label for="f-msg"><span lang="it">Desideri</span><span lang="en">Wishes</span></label><textarea id="f-msg" name="msg" rows="4"></textarea></div>
+      <label class="check"><input type="checkbox" id="f-ok" required><span><span lang="it">Ho capito che questo è un sito dimostrativo e che il modulo non invia dati.</span><span lang="en">I understand this is a demo site and the form sends no data.</span></span></label>
+      <p class="err" data-for="f-ok"></p>
+      <button class="btn btn--brass" type="submit"><span lang="it">Invia richiesta (demo)</span><span lang="en">Send enquiry (demo)</span></button>
+      <div class="form__ok" id="formok" hidden tabindex="-1"><p class="eyebrow"><span lang="it">Conferma dimostrativa</span><span lang="en">Demo confirmation</span></p><p><span lang="it">Grazie. In un sito reale la richiesta arriverebbe ora all’armatore. Qui non è stato inviato nulla.</span><span lang="en">Thank you. On a live site the enquiry would now reach the owner. Nothing has been sent here.</span></p></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot__big">Porto Cervo <em>·</em> 41°08′N 9°32′E</p>
+    <p class="foot__note"><strong><span lang="it">Sito dimostrativo non ufficiale; Wajer è un marchio del suo titolare.</span><span lang="en">Unofficial demo site; Wajer is a trademark of its owner.</span></strong> <span lang="it">La barca 3D è un’illustrazione procedurale. Dati tecnici dalla scheda pubblica del costruttore. Mappa © OpenStreetMap contributors (ODbL).</span><span lang="en">The 3D yacht is a procedural illustration. Specifications from the builder’s public model page. Map © OpenStreetMap contributors (ODbL).</span></p>
+    <details class="credits"><summary><span lang="it">Crediti delle immagini</span><span lang="en">Image credits</span></summary><ol id="credits"></ol></details>
+    <p class="foot__small"><span lang="it">Caratteri: Instrument Serif e Hanken Grotesk (SIL OFL 1.1). three.js (MIT).</span><span lang="en">Typefaces: Instrument Serif and Hanken Grotesk (SIL OFL 1.1). three.js (MIT).</span></p>
+  </div>
+</footer>
+</body>
+</html>
